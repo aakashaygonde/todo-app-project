@@ -8,6 +8,8 @@ This project implements full CRUD functionality for managing daily tasks, with a
 
 ## 📸 Preview  
 <img width="1919" height="921" alt="image" src="https://github.com/user-attachments/assets/e3ff0a20-c022-4581-b1d5-1f5d65e7d650" />
+<img width="206" id="phone-view" height="443" alt="image" src="https://github.com/user-attachments/assets/90088f1e-7ef1-407c-9d6b-925a2f2c6cd8" />
+
 
 
 ## 🚀 Features  
