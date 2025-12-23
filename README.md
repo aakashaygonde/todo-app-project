@@ -4,10 +4,11 @@ A modern and responsive Todo application built using React and Tailwind CSS, foc
 This project implements full CRUD functionality for managing daily tasks, with a minimal and user-friendly interface designed using utility-first styling.
 
 ## 🔗 Live Demo  
-👉 (Add your deployed link here)
+👉 https://aakashaygonde.github.io/todo-app-project/
 
 ## 📸 Preview  
-(Add screenshot here)
+<img width="1919" height="921" alt="image" src="https://github.com/user-attachments/assets/e3ff0a20-c022-4581-b1d5-1f5d65e7d650" />
+
 
 ## 🚀 Features  
 - Add new tasks  
